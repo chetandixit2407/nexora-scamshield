@@ -1,0 +1,33 @@
+# Node / Web preview
+node_modules/
+build/
+dist/
+coverage/
+
+# Python / Streamlit
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Large raw datasets (downloaded via scripts/download_data.py)
+data/raw/
+data/*.zip
+data/SMSSpamCollection
+data/top-1m.csv
+data/tranco_top1m.csv
+data/openphish_feed.txt
+data/phishing_urls_raw.csv
+
+# OS / Logs
+.DS_Store
+*.log
